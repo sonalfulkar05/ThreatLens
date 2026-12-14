@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw datasets (downloaded in Phase 2, excluded from git)
+data/raw/
+
+# Serialized model artifacts
+models/*.pkl
+models/*.keras
+models/*.h5
+models/*.joblib
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing & linting caches
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
